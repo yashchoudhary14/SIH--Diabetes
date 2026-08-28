@@ -1,0 +1,20 @@
+# Environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Data and model artefacts -- regenerate with scripts/run_all.py
+data/
+outputs/
+*.pt
+*.onnx
+*.npz
+
+# Generated MATLAB bridge (regenerate: run_simulation.py --export-matlab)
+matlab/*.m
+
+# Scratch
+scripts/_chain.sh
+.DS_Store
